@@ -1,25 +1,29 @@
-## Olá me chamo Matheus.
-<h2>Sou um desenvolvedor Full-Stack apaixonado por criar soluções escaláveis e inovadoras.</h2>
+# Olá, eu sou o Matheus Luan 👋
 
-<div style="display: inline_block"><br>
-  <img align="left" alt="Wax-Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="left" alt="Wax-Ts" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-plain.svg">
-  <img align="left" alt="Wax-React" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg">
-  <img align="left" alt="Wax-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="left" alt="Wax-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-   <img align="left" alt="Wax-CSS" height="35" width="35" src="https://img.icons8.com/?size=100&id=45490&format=png&color=000000">
-</div>
+Graduado em **Análise e Desenvolvimento de Sistemas** (UNIFRAN / Cruzeiro do Sul) e cursando **Técnico em Informática (ETEC)**[cite: 1]. Unindo desenvolvimento de software, noções de UI e vivência prática com suporte, redes e resolução de problemas[cite: 1, 2].
+
+## 💻 Stack & Especialidades
+
+- **Foco Principal:** **JavaScript** e **C#**
+- **Web & Dados:** HTML, CSS, PHP, MySQL (com manipulação e modelagem voltada a JSON)[cite: 1, 2]
+- **Boas Práticas & Base Técnica:** Versionamento com Git/GitHub, lógica de programação, UI Design, Windows/Linux, noções de redes (TCP/IP, DNS, DHCP) e troubleshooting[cite: 1, 2]
+
+## 🚀 O que estou construindo e estudando
+
+- Aplicações e projetos práticos em **JavaScript** e **C#**
+- Soluções voltadas a sistemas web, varejo e otimização de rotinas/processos[cite: 1]
+- Evolução contínua em arquitetura, código limpo e usabilidade[cite: 1, 2]
+
+
 
    ## 
 
-   <div>
-     <h1>📫 Entre em contato comigo!</h1>
-   </div>
 
 <div> 
-  <a href="https://www.instagram.com/_lingunie_/#" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <a href = "malito:matheusluan04@gmail.com"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  <a href="https://www.linkedin.com/in/matheus-saturnino-a87214245" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
+📫 Contato
+
+- **LinkedIn:** [Matheus Saturnino](https://www.linkedin.com/in/matheus-saturnino-a87214245)[cite: 1]
+- **E-mail:** matheusluan04@gmail.com[cite: 1]
 
   <picture>
   <source
