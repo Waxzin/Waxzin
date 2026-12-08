@@ -11,8 +11,8 @@ Graduado em **Análise e Desenvolvimento de Sistemas** (UNIFRAN / Cruzeiro do Su
 ## 🚀 O que estou construindo e estudando
 
 - Aplicações e projetos práticos em **JavaScript** e **C#**
-- Soluções voltadas a sistemas web, varejo e otimização de rotinas/processos[cite: 1]
-- Evolução contínua em arquitetura, código limpo e usabilidade[cite: 1, 2]
+- Soluções voltadas a sistemas web, varejo e otimização de rotinas/processos.
+- Evolução contínua em arquitetura, código limpo e usabilidade.
 
 
 
