@@ -2,13 +2,13 @@
 
 Graduado em **Análise e Desenvolvimento de Sistemas** (UNIFRAN / Cruzeiro do Sul) e cursando **Técnico em Informática (ETEC)**. Unindo desenvolvimento de software, noções de UI e vivência prática com suporte, redes e resolução de problemas.
 
-## 💻 Stack & Especialidades
+## Stack & Especialidades
 
 - **Foco Principal:** **JavaScript** e **C#**
 - **Web & Dados:** HTML, CSS, PHP, MySQL (com manipulação e modelagem voltada a JSON).
 - **Boas Práticas & Base Técnica:** Versionamento com Git/GitHub, lógica de programação, UI Design, Windows/Linux, noções de redes (TCP/IP, DNS, DHCP) e troubleshooting.
 
-## 🚀 O que estou construindo e estudando
+##  O que estou construindo e estudando
 
 - Aplicações e projetos práticos em **JavaScript** e **C#**
 - Soluções voltadas a sistemas web, varejo e otimização de rotinas/processos.
