@@ -1,6 +1,6 @@
 # Olá, eu sou o Matheus Luan.
 
-Graduado em **Análise e Desenvolvimento de Sistemas** (UNIFRAN / Cruzeiro do Sul) e cursando **Técnico em Informática (ETEC)**[cite: 1]. Unindo desenvolvimento de software, noções de UI e vivência prática com suporte, redes e resolução de problemas.
+Graduado em **Análise e Desenvolvimento de Sistemas** (UNIFRAN / Cruzeiro do Sul) e cursando **Técnico em Informática (ETEC)**. Unindo desenvolvimento de software, noções de UI e vivência prática com suporte, redes e resolução de problemas.
 
 ## 💻 Stack & Especialidades
 
@@ -15,9 +15,7 @@ Graduado em **Análise e Desenvolvimento de Sistemas** (UNIFRAN / Cruzeiro do Su
 - Evolução contínua em arquitetura, código limpo e usabilidade.
 
 
-
    ## 
-
 
 <div> 
 📫 Contato
